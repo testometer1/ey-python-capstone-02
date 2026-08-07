@@ -1,0 +1,14 @@
+{
+    "id": 101,
+    "name": "vaibhav",
+    "email": "alice.j@example.com",
+    "is_active": true,
+    "roles": [
+        "Admin",
+        "User"
+    ],
+    "profile": {
+        "age": 28,
+        "theme": "dark"
+    }
+}
